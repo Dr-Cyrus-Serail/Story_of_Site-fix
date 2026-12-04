@@ -8,7 +8,7 @@ Modifications to SCP-682’s spawn mechanics and AI, plus a 4GiB patch for the m
 SCP-682 now spawns on the lower level of the large chamber (testroom). 
 Its behavior has been slightly adjusted: it remains stationary until the player opens the door to the lower level, and it no longer spins in place when it lacks a target. 
 The door to the lower level of the large chamber is now locked and requires a Level 4 Keycard to open.
-A 4-GiB patch has been applied to the game file so that the game can use more than 2 GiB of memory and avoid crashing on newer devices.
+The game executable has been patched with the 4-GiB patch, allowing it to use more than 2 GiB of memory and preventing crashes on newer hardware.
 
 
 Regalis11 — SCP: Containment Breach
